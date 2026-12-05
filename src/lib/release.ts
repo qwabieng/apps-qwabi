@@ -1,12 +1,12 @@
 // Written by qSMS/scripts/release-apk.sh. Rollback = revert this entry.
 export const qsmsRelease = {
-  version: '0.7.0',
-  versionCode: 21,
-  releasedOn: '2026-11-23',
-  fileName: 'qsms-0.7.0.apk',
+  version: '0.7.1',
+  versionCode: 22,
+  releasedOn: '2026-12-06',
+  fileName: 'qsms-0.7.1.apk',
   sizeMb: 33.5,
-  sha256: '865b2b793373d77d9da3af26f606e94aa4c64fbc54e426c28e431fcf8018791a',
-  url: 'https://qaacgbjsedgvbjghaokn.supabase.co/storage/v1/object/public/downloads/qsms-0.7.0.apk',
+  sha256: '6090048384d1261976397b4e1b807cc93704710999950e00d0e1e36ac2198994',
+  url: 'https://qaacgbjsedgvbjghaokn.supabase.co/storage/v1/object/public/downloads/qsms-0.7.1.apk',
   minAndroid: '7.0',
 };
 
