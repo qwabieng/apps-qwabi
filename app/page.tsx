@@ -4,7 +4,10 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { DownloadCount } from '@/components/download-count';
+import { HomeSeo, homeMetadata } from '@/components/home-seo';
 import { ussdguardRelease, screenLockRelease, qwabiTrackRelease, qDimAndroidRelease, qThemeAndroidRelease, qshareRelease, qsmsRelease, qLogRelease } from '@/src/lib/release';
+
+export const metadata = homeMetadata;
 
 type Status = 'beta' | 'pilot' | 'stable' | 'comingsoon';
 
@@ -44,12 +47,12 @@ const released: AppEntry[] = [
     name: 'qLock',
     tagline: 'Screen and app access protection',
     description:
-      'Multi-mode screen protection with flexible unlock combinations (PIN, pattern, regex), face-based intruder detection, unlock insights, and user-configurable macro automations. No root required.',
+      'Multi-mode screen protection with flexible unlock combinations (PIN, pattern, regex), unlock selfies, unlock insights, and user-configurable macro automations. No root required.',
     platform: 'Android',
     status: 'beta',
     gradient: 'from-blue-800/30 to-slate-900/50',
     icon: '/apps/q-lock/icon.svg',
-    tags: ['Security', 'Face ID', 'Automations'],
+    tags: ['Security', 'Unlock selfies', 'Automations'],
     href: '/apps/screen-lock',
     version: screenLockRelease.version,
   },
@@ -286,7 +289,7 @@ export default function HomePage() {
           Apps by Qwabi
         </h1>
         <p className="text-lg text-muted-foreground max-w-xl">
-          Mobile and web tools built to solve real problems — primarily for Android,
+          Mobile and web tools built to solve real problems, primarily for Android,
           made in South Africa.
         </p>
       </div>
@@ -318,7 +321,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="coming-heading">
+      <section aria-labelledby="coming-heading" className="mb-16">
         <h2 id="coming-heading" className="mb-6 text-xl font-semibold text-foreground">
           Coming soon
         </h2>
@@ -328,6 +331,8 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <HomeSeo />
     </div>
   );
 }

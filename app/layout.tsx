@@ -7,9 +7,11 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: { default: 'Qwabi Apps', template: '%s — Qwabi Apps' },
-  description: 'Apps built by Qwabi — mobile and web tools for real problems.',
+  title: { default: 'Qwabi Apps | Android apps made in South Africa', template: '%s | Qwabi Apps' },
+  description:
+    'Free Android apps from Qwabi Engineering in South Africa: phone, SMS, file sharing, screen lock, alarms, automation and phone recovery.',
   metadataBase: new URL('https://apps.qwabi.co.za'),
+  applicationName: 'Qwabi Apps',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

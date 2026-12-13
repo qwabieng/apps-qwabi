@@ -1,9 +1,10 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/src/lib/seo';
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: '/about',
   title: 'About Qwabi Apps',
-  description: 'About Qwabi Apps and Qwabi Engineering.',
-};
+  description: 'Qwabi Apps is a suite of Android tools built by Qwabi Engineering in South Africa.',
+});
 
 const apps = [
   ['qLock', 'Protect the screen and private apps.'],

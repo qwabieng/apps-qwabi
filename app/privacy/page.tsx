@@ -1,9 +1,10 @@
-import type { Metadata } from 'next';
+import { pageMetadata } from '@/src/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Privacy policy | Qwabi Apps',
+export const metadata = pageMetadata({
+  path: '/privacy',
+  title: 'Privacy policy',
   description: 'How Qwabi Apps, including qSMS and qPhone, handle your data and Google user data.',
-};
+});
 
 const sections: { title: string; body: string[] }[] = [
   {
