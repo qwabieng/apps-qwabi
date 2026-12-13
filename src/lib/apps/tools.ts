@@ -67,11 +67,11 @@ export const qautomate: AppGuide = {
   name: 'qAutomate',
   metaTitle: 'qAutomate Android automation and USSD macros',
   metaDescription:
-    'qAutomate builds Android macros that run USSD codes, send SMS, call web APIs and react to time, battery, Wi-Fi, location, SMS, call and alarm events.',
+    'qAutomate builds Android macros that run USSD codes, send SMS and call web APIs on a schedule, or when an MQTT message or qAlarm event arrives.',
   category: 'UtilitiesApplication',
   operatingSystem: 'Android 7.0 or newer',
   summary:
-    'qAutomate is an automation app for Android. You build a macro from a trigger, optional conditions and a list of actions, for example dialling a USSD code every morning or sending an SMS when the battery runs low. It keeps a run history so you can see what happened.',
+    'qAutomate is an automation app for Android. You build a macro from a trigger, optional conditions and a list of actions, for example dialling a USSD code every morning or sending an SMS at a set time. It keeps a run history so you can see what happened.',
   icon: '/apps/q-automate/icon.svg',
   releaseKey: 'qautomateRelease',
   downloadApp: 'ussd-automations',
@@ -79,19 +79,19 @@ export const qautomate: AppGuide = {
     {
       heading: 'Triggers',
       items: [
-        { title: 'Time', body: 'Daily, weekly, on a specific date or on a repeating interval.' },
-        { title: 'Device and network', body: 'Battery level, charging, restart, app opened or closed, Wi-Fi, internet and places.' },
-        { title: 'Messages and alarms', body: 'Incoming SMS, MQTT messages and qAlarm events.' },
+        { title: 'Time', body: 'Daily, once on a set date and time, or on a repeating interval of 15 minutes or more.' },
+        { title: 'Messages and alarms', body: 'MQTT messages and qAlarm events.' },
+        { title: 'Screen', body: 'Screen on and screen off, while qAutomate is still running.' },
         { title: 'Calls', body: 'Call rules run in qPhone, and qAutomate can manage them once you enable the link.' },
       ],
     },
     {
       heading: 'Actions',
       items: [
-        { title: 'Phone', body: 'Dial USSD codes, send SMS, place calls, show notifications, set volume, brightness, do not disturb and wallpaper.' },
-        { title: 'Web and services', body: 'HTTP requests, MQTT, Slack, Discord, Telegram, ntfy, email and Dropbox.' },
-        { title: 'Files and media', body: 'Save text, CSV or JSON, record audio, take photos and speak text aloud.' },
-        { title: 'Logic', body: 'Variables, if and else, waits, questions to you and calling another macro.' },
+        { title: 'Phone', body: 'Dial USSD codes, send SMS, place calls, show notifications, set volume, brightness and do not disturb.' },
+        { title: 'Web and services', body: 'HTTP requests, MQTT, Slack, Discord, Telegram, ntfy and email drafts.' },
+        { title: 'Files and media', body: 'Save text, CSV or JSON, play sounds and speak text aloud.' },
+        { title: 'Logic', body: 'Variables, if and else, waits and calling another macro.' },
       ],
     },
     {
@@ -115,6 +115,7 @@ export const qautomate: AppGuide = {
   },
   notes: [
     'Some actions depend on your Android version and phone brand, which may restrict them.',
+    'The editor also lists triggers and actions that do not run yet, including battery, charging, Wi-Fi, app, place, weekly and incoming SMS triggers, and audio and camera recording.',
     'Imported macros can send messages or reach the internet. Read one before you enable it.',
     'SMS and USSD actions can cost airtime.',
   ],
